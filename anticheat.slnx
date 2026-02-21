@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="anticheat/anticheat.vcxproj" Id="244d81e2-f3b3-48e5-9785-ef50ac3bcfc8" />
+</Solution>

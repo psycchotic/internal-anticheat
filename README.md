@@ -1,6 +1,6 @@
 # internal-anticheat
-A simple C++ anticheat mainly against DLL injection and other code execution exploit. You can see a usage example in `anticheat.cpp`
-- This AC protects against foreign threads, import table hooking, dll hollowing and debuggers.
+A simple C++ anticheat mainly against DLL injection and other code execution exploits. You can find a usage example in `anticheat.cpp`
+- This AC protects against foreign threads, import table hooking, DLL hollowing and debuggers.
 - All allocated RWX memory regions are detected, if you are using JIT in your code, please exclude the RWX scanner from the detector list in `DetectorManager.cpp`
 - Protection against third party thread freezes via heartbeat monitoring
 
@@ -12,6 +12,6 @@ List of stuff that this anticheat does not detect:
 
 # TODO for you
 - If you will use a module that utilizes threads, whitelist it in `ForeignThreads.cpp`
-- Go kernel mode if you want this to be serious
+- Go kernel mode (if you want this to be serious) and add more advanced protection
 - Handle detections by crashing the process and logging the detection
-- Encrypt strings for harder reverse engineering
+- Encrypt strings for harder reverse engineering, you can use xorstr

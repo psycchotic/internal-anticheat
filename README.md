@@ -6,9 +6,9 @@ A simple C++ anticheat mainly against DLL injection and other code execution exp
 
 # Vulnerabilities
 List of stuff that this anticheat does not detect:
-- Almost any kernel, hypervisor or HAL injection method
+- Almost any kernel, hypervisor or HAL injection method (as long as they bypass integrity checks)
 - External memory writes / reads (you would have to protect it yourself or go kernel to strip off a handle's rights)
-- Some manual map methods
+- Some manual map methods that dont allocate RWX regions or use other advanced trickery
 
 # TODO for you
 - If you will use a module that utilizes threads, whitelist it in `ForeignThreads.cpp`
